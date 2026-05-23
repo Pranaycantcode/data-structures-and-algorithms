@@ -1,0 +1,9 @@
+# Compiled Executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Build directories
+.vscode/
+build/
